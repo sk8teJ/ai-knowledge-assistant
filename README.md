@@ -8,7 +8,6 @@
   <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
   <img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
   <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-5B6CFF?style=flat-square">
-  <img alt="Educational project" src="https://img.shields.io/badge/Project-Educational-64748B?style=flat-square">
 </p>
 
 **AI Knowledge Assistant** — приложение для поиска информации и ответов на вопросы по загруженным документам с использованием подхода RAG (Retrieval-Augmented Generation).
